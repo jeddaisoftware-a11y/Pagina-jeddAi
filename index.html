@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>JEDD AI</title>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/ScrollTrigger.min.js"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <link rel="icon" type="image/png" href="img/LOGO JEDD AI CUADRADO.PNG">
+    <link href="Estiloindex.css" rel="stylesheet" type="text/css"/>
+    
+</head>
+<body class="dark-mode">
+
+<header class="site-header">
+    <div class="header-inner">
+        <a href="#hero" class="logo-link">
+            <img src="img/LOGO JEDD AI.png" alt="JEDD AI" class="logo">
+        </a>
+        
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+            <i class="fas fa-bars"></i>
+        </button>
+        
+        <nav id="main-nav" class="main-nav" aria-label="Menú principal">
+            <ul>
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#faqs">Valores</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section id="hero" class="full-screen-section">
+        <img src="img/LOGO JEDD AI.png" alt="Logo de JEDD AI" class="nosotros-logo">
+        <p class="animate-text">"Tecnología segura, soluciones inteligentes: Impulsa el futuro de tu empresa."</p>
+        <div style="height: 100px;"></div>
+    </section>
+
+    <section id="nosotros" class="full-screen-section">
+        <div class="panel">
+            <h2 class="animate-reveal" data-text="Nuestra Filosofía">Nuestra Filosofía</h2>
+            <div class="nosotros-columns">
+                <article class="animate-card" data-delay="0.1">
+                    <h3><i class="fas fa-rocket"></i> Misión</h3>
+                    <p>Desarrollar soluciones innovadoras, seguras y de alta calidad que superen las expectativas de nuestros clientes y definan nuevos estándares en la industria tecnológica.</p>
+                </article>
+                <article class="animate-card" data-delay="0.2">
+                    <h3><i class="fas fa-eye"></i> Visión</h3>
+                    <p>Ser reconocidos globalmente por la innovación y la excelencia técnica, siendo el socio tecnológico preferido para empresas que buscan una transformación digital integral.</p>
+                </article>
+                <article class="animate-card" data-delay="0.3">
+                    <h3><i class="fas fa-bullseye"></i> Objetivo</h3>
+                    <p>Impulsar el crecimiento y la eficiencia de empresas mediante software de vanguardia, automatización avanzada e implementación estratégica de inteligencia artificial.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="full-screen-section">
+        <div class="panel">
+            <h2 class="animate-reveal" data-text="Servicios de Vanguardia">Servicios de Vanguardia</h2>
+            <div class="servicios-grid">
+                <div class="servicio-item animate-card" data-delay="0.4">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Aplicaciones web y móviles</h3>
+                    <p>Creación de aplicaciones a medida con arquitecturas modernas (React, Vue, Native) para plataformas Android, iOS y Web.</p>
+                </div>
+                <div class="servicio-item animate-card" data-delay="0.5">
+                    <i class="fas fa-brain"></i>
+                    <h3>Consultoría en IA</h3>
+                    <p>Implementación de modelos de Machine Learning y sistemas de IA generativa para optimizar procesos y toma de decisiones.</p>
+                </div>
+                <div class="servicio-item animate-card" data-delay="0.6">
+                    <i class="fas fa-cogs"></i>
+                    <h3>Automatización de Procesos (RPA)</h3>
+                    <p>Optimización de flujos de trabajo repetitivos y aumento de la eficiencia operativa de tu equipo, minimizando el error manual.</p>
+                </div>
+                <div class="servicio-item animate-card" data-delay="0.7">
+                    <i class="fas fa-store"></i>
+                    <h3>E-commerce de Alto Rendimiento</h3>
+                    <p>Desarrollo de tiendas en línea escalables y seguras, enfocadas en la experiencia del usuario y la conversión de ventas.</p>
+                </div>
+                <div class="servicio-item animate-card" data-delay="0.8">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Análisis de Datos e Insights</h3>
+                    <p>Transformamos grandes volúmenes de datos en información valiosa y visualizaciones interactivas para decisiones estratégicas.</p>
+                </div>
+                <div class="servicio-item animate-card" data-delay="0.9">
+                    <i class="fas fa-wrench"></i>
+                    <h3>Mantenimiento y Soporte 24/7</h3>
+                    <p>Soporte técnico y mantenimiento preventivo continuo para asegurar el rendimiento óptimo y la seguridad de tus sistemas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="proyectos" class="full-screen-section">
+        <div class="panel">
+            <h2 class="animate-reveal" data-text="Nuestros Proyectos Estelares">Nuestros Proyectos Estelares</h2>
+            <p class="animate-reveal" data-delay="0.2">Pasa el ratón sobre un proyecto para ver un demo rápido de su interfaz.</p>
+            <div class="proyectos">
+                <article class="proyecto animate-card" data-delay="0.3">
+                    <div class="media-container">
+                        <img src="img/GEMA INVENTORY RECT.PNG" alt="Gemma Inventory - App de Doctores" loading="lazy"/>
+                        <video loop muted preload="none">
+                            <source src="img/GEMS.mp4" type="video/mp4">
+                            Tu navegador no soporta videos.
+                        </video>
+                    </div>
+                    <div class="proyecto-info">
+                        <h3>Gemma Inventory (SaaS)</h3>
+                        <p>App de venta de productos y gestión de eventos para médicos cirujanos.</p>
+                    </div>
+                </article>
+                <article class="proyecto animate-card" data-delay="0.4">
+                    <div class="media-container">
+                        <img src="img/gestion.png" alt="Gestión de Proyectos - Dashboard" loading="lazy"/> 
+                        <video loop muted preload="none">
+                            <source src="img/GESTION.mp4" type="video/mp4">
+                            Tu navegador no soporta videos.
+                        </video>
+                    </div>
+                    <div class="proyecto-info">
+                        <h3>Dashboard de Proyectos</h3>
+                        <p>Plataforma de gestión para agilizar las tareas asignadas y el seguimiento del progreso.</p>
+                    </div>
+                </article>
+                <article class="proyecto animate-card" data-delay="0.5">
+                    <div class="media-container">
+                        <img src="img/deportes.png" alt="Tienda de Deportes - E-commerce" loading="lazy"/>
+                        <video loop muted preload="none">
+                            <source src="img/Video_De_Playeras_Felices.mp4" type="video/mp4">
+                            Tu navegador no soporta videos.
+                        </video>
+                    </div>
+                    <div class="proyecto-info">
+                        <h3>E-commerce Deportivo</h3>
+                        <p>Solución de venta de artículos deportivos para vendedores minoristas con alta personalización.</p>
+                    </div>
+                </article>
+                <article class="proyecto animate-card" data-delay="0.6">
+                    <div class="media-container">
+                        <img src="img/citas.png" alt="Citas Médicas - Agendador" loading="lazy"/>
+                        <video loop muted preload="none">
+                            <source src="img/CITAS.mp4" type="video/mp4">
+                            Tu navegador no soporta videos.
+                        </video>
+                    </div>
+                    <div class="proyecto-info">
+                        <h3>Agendador Inteligente</h3>
+                        <p>Aplicación para agilizar la gestión de citas médicas y listas de espera, optimizando el tiempo.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    
+    <section id="faqs" class="full-screen-section" style="min-height: 50vh;">
+        <div class="panel">
+            <h2 class="animate-reveal" data-text="¿Por qué Elegir JEDD AI?">¿Por qué Elegir JEDD AI?</h2>
+            
+            <div class="accordion-container">
+                <div class="accordion-item animate-card" data-delay="0.1">
+                    <div class="accordion-header">
+                        <h3><i class="fas fa-shield-alt"></i> Seguridad y Confianza</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Nuestro enfoque principal es la seguridad. Desarrollamos con estándares de cifrado de última generación, asegurando que tus datos y los de tus clientes estén siempre protegidos.</p>
+                    </div>
+                </div>
+                <div class="accordion-item animate-card" data-delay="0.2">
+                    <div class="accordion-header">
+                        <h3><i class="fas fa-bolt"></i> Innovación y Velocidad</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Utilizamos arquitecturas modernas como la Jamstack y microservicios, lo que resulta en un rendimiento increíblemente rápido y una escalabilidad sin límites para el futuro de tu empresa.</p>
+                    </div>
+                </div>
+                <div class="accordion-item animate-card" data-delay="0.3">
+                    <div class="accordion-header">
+                        <h3><i class="fas fa-users-cog"></i> Soporte Humano 24/7</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Detrás de nuestra IA, hay un equipo humano dedicado. Ofrecemos soporte técnico continuo y personalizado, disponible en cualquier momento para resolver cualquier incidencia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer id="contacto" class="footer">
+    <div class="footer-grid">
+        <div class="footer-column">
+            <h4>Navegación</h4>
+            <ul>
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#faqs">Valores</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h4>Contacto</h4>
+            <ul>
+                <li>Email: <a href="mailto:jedd.ai.software@gmail.com">jedd.ai.software@gmail.com</a></li>
+                <li>Horario: 7:00 - 14:00</li>
+                <li>Dirección: <a href="https://www.google.com/maps/place/Centro+Estudios+Cient%C3%ADficos+y+Tecnol%C3%B3gicos+(CECyT+9)+%22Juan+de+Dios+B%C3%A1tiz%22/@19.4540232,-99.180262,16z/data=!4m10!1m2!2m1!1scecyt+9!3m6!1s0x85cdffeaf6b0a85d:0xb6ad4ff925a0d906!8m2!3d19.4540242!4d-99.1752031!15sCgdjZWN5dCA5kgEScG9seXRlY2huaWNfc2Nob29sqgEvEAEyHhABIhrYt_55AWKCYj95Q5I9zfoD70JQH86uaucXZTILEAIiB2NlY3l0IDngAQA!16s%2Fg%2F11fw309868?entry=ttu&g_ep=EgoyMDI1MDkxNy4wIKXMDSoASAFQAw%3D%3D">Mar Mediterráneo 227, Nextitla, Miguel Hidalgo, 11420 Ciudad de México, CDMX</a></li>
+            </ul>
+            <div class="social-icons">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h4>Legal</h4>
+            <ul>
+                <li><a href="aviso_privacidad.html">Aviso de privacidad</a></li>
+                <li><a href="terminos_uso.html">Términos y Condiciones de Uso</a></li>
+                <li><a href="politicas_empresa.html">Políticas de la Empresa</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="footer-options">
+            <button class="dark-mode-toggle">
+                <i class="fas fa-moon"></i>
+                <span id="dark-mode-text">Modo oscuro</span>
+            </button>
+        </div>
+        <div class="footer-copyright">
+            <p>© 2025 JEDD AI, S.A. de C.V.</p>
+        </div>
+    </div>
+</footer>
+
+<button id="scroll-to-top" title="Subir">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    document.addEventListener('DOMContentLoaded', function () {
+        const body = document.body;
+        const header = document.querySelector('.site-header');
+        const scrollToTopBtn = document.getElementById('scroll-to-top');
+        const darkModeToggle = document.querySelector('.dark-mode-toggle');
+        const darkModeText = document.getElementById('dark-mode-text');
+        const darkModeIcon = darkModeToggle ? darkModeToggle.querySelector('i') : null;
+
+        // ===========================================
+        // 1. LÓGICA DE MODO OSCURO / CLARO
+        // ===========================================
+        function setDarkMode(isDarkMode) {
+            if (isDarkMode) {
+                body.classList.add('dark-mode');
+                body.classList.remove('light-mode');
+                localStorage.setItem('darkMode', 'enabled');
+                if (darkModeText) darkModeText.textContent = 'Modo claro';
+                if (darkModeIcon) {
+                    darkModeIcon.classList.remove('fa-moon');
+                    darkModeIcon.classList.add('fa-sun');
+                }
+            } else {
+                body.classList.remove('dark-mode');
+                body.classList.add('light-mode');
+                localStorage.setItem('darkMode', 'disabled');
+                if (darkModeText) darkModeText.textContent = 'Modo oscuro';
+                if (darkModeIcon) {
+                    darkModeIcon.classList.remove('fa-sun');
+                    darkModeIcon.classList.add('fa-moon');
+                }
+            }
+        }
+
+        if (darkModeToggle) {
+            const initialDarkMode = localStorage.getItem('darkMode') !== 'disabled';
+            setDarkMode(initialDarkMode);
+            
+            darkModeToggle.addEventListener('click', () => {
+                const isDarkModeEnabled = body.classList.contains('dark-mode');
+                setDarkMode(!isDarkModeEnabled);
+            });
+        }
+
+        // ===========================================
+        // 2. LÓGICA DE SCROLL (Header shrink, Scroll-to-Top)
+        // ===========================================
+        window.addEventListener('scroll', () => {
+            header.classList.toggle('shrink', window.scrollY > 10);
+            scrollToTopBtn.classList.toggle('show', window.scrollY > 300);
+        });
+
+        scrollToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        
+        // ===========================================
+        // 3. ANIMACIONES (GSAP + ScrollTrigger) - Ajustadas para ser más suaves
+        // ===========================================
+        const animateTitles = (element) => {
+            const originalText = element.getAttribute('data-text');
+            const characters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*()';
+            const tl = gsap.timeline({ paused: true });
+
+            // Animación de "glitch" más sutil y solo al inicio
+            tl.to(element, {
+                duration: 0.8, ease: "power1.out",
+                onUpdate: () => {
+                    if (tl.progress() < 0.5) { // Solo en la primera mitad para el glitch
+                        let newText = '';
+                        const glitchIntensity = (1 - tl.progress()) * 0.4; // Menos intenso
+                        for (let i = 0; i < originalText.length; i++) {
+                            newText += Math.random() < glitchIntensity ? characters.charAt(Math.floor(Math.random() * characters.length)) : originalText[i];
+                        }
+                        element.textContent = newText;
+                    } else if (tl.progress() >= 0.5 && element.textContent !== originalText) {
+                        element.textContent = originalText; // Asegura que el texto final sea el correcto
+                    }
+                }
+            }, 0); 
+            
+            tl.fromTo(element, { opacity: 0, y: 20 }, { 
+                opacity: 1, y: 0, duration: 0.6, ease: 'power2.out',
+                onComplete: () => { element.textContent = originalText; } // Asegura el texto final
+            }, 0); // Empieza al mismo tiempo que el glitch
+            
+            return tl;
+        };
+
+        // Animaciones iniciales más suaves
+        gsap.fromTo('.nosotros-logo', { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 1.2, ease: 'back.out(1.2)' });
+        gsap.fromTo('.animate-text', { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.8, stagger: 0.2, delay: 0.3, ease: 'power2.out' });
+
+        document.querySelectorAll('.panel').forEach(panel => {
+            gsap.fromTo(panel, { opacity: 0, y: 40, scale: 0.98 }, { 
+                opacity: 1, y: 0, scale: 1, duration: 0.7, ease: 'power2.out',
+                scrollTrigger: { 
+                    trigger: panel, 
+                    start: 'top 80%', // Empieza antes
+                    toggleActions: 'play none none reverse' // Animación inversa al salir del scroll
+                }
+            });
+            
+            const titleElement = panel.querySelector('.animate-reveal[data-text]');
+            if (titleElement) {
+                const titleTimeline = animateTitles(titleElement);
+                ScrollTrigger.create({
+                    trigger: titleElement, start: "top 85%",
+                    onEnter: () => titleTimeline.play(),
+                    onLeaveBack: () => titleTimeline.reverse(0), // Reinicia la animación al salir hacia arriba
+                });
+            }
+
+            panel.querySelectorAll('.animate-card').forEach(card => {
+                gsap.fromTo(card, { opacity: 0, y: 20 }, {
+                    opacity: 1, y: 0, duration: 0.6, delay: parseFloat(card.dataset.delay) || 0, ease: 'power2.out',
+                    scrollTrigger: { 
+                        trigger: panel, 
+                        start: 'top 75%', // Retraso un poco más
+                        toggleActions: 'play none none reverse' 
+                    }
+                });
+            });
+        });
+
+        // ===========================================
+        // 4. EFECTO DE CARTA INTERACTIVA (Tilt 3D + Neón Glow)
+        // ===========================================
+        const interactiveElements = document.querySelectorAll('.panel, .proyecto, .nosotros-columns article, .servicio-item, .accordion-item');
+        const MAX_TILT = 5;
+        const MAX_MAGNET = 10;
+
+        interactiveElements.forEach(card => {
+            const handleMouseMove = (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left; 
+                const y = e.clientY - rect.top; 
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+
+                const rotateX = ((y - centerY) / centerY) * -MAX_TILT;
+                const rotateY = ((x - centerX) / centerX) * MAX_TILT;
+                const magnetX = ((x - centerX) / centerX) * (MAX_MAGNET * 0.5);
+                const magnetY = ((y - centerY) / centerY) * (MAX_MAGNET * 0.5);
+
+                const distanceToCenter = Math.hypot(x - centerX, y - centerY);
+                const maxDistance = Math.hypot(centerX, centerY);
+                let glowIntensity = Math.min(Math.max((1 - (distanceToCenter / (maxDistance * 1.5))) * 1.5, 0), 1);
+
+                gsap.to(card, {
+                    x: magnetX, y: magnetY, rotateX: rotateX, rotateY: rotateY,
+                    duration: 0.3, ease: 'power2.out', transformPerspective: 1000
+                });
+                
+                card.style.setProperty('--glow-x', `${(x / rect.width) * 100}%`);
+                card.style.setProperty('--glow-y', `${(y / rect.height) * 100}%`);
+                
+                if (body.classList.contains('dark-mode')) {
+                    card.style.setProperty('--glow-intensity', glowIntensity.toString());
+                } else {
+                    card.style.setProperty('--glow-intensity', '0');
+                }
+            };
+
+            const handleMouseLeave = () => {
+                gsap.to(card, {
+                    x: 0, y: 0, rotateX: 0, rotateY: 0,
+                    duration: 0.8, ease: 'elastic.out(1, 0.5)', transformPerspective: 1000
+                });
+                gsap.to(card, { '--glow-intensity': 0, duration: 0.5 });
+            };
+
+            card.addEventListener('mousemove', handleMouseMove);
+            card.addEventListener('mouseleave', handleMouseLeave);
+        });
+
+        // ===========================================
+        // 5. LÓGICA DE PROYECTOS (Video en Hover)
+        // ===========================================
+        document.querySelectorAll('.proyecto').forEach(article => {
+            const video = article.querySelector('video');
+            if (video) {
+                article.addEventListener('mouseenter', () => {
+                    video.currentTime = 0; 
+                    video.play().catch(e => console.warn('Video autoplay prevented:', e.message));
+                });
+                article.addEventListener('mouseleave', () => video.pause());
+            }
+        });
+        
+        // ===========================================
+        // 6. LÓGICA DEL ACORDEÓN
+        // ===========================================
+        document.querySelectorAll('.accordion-header').forEach(header => {
+            header.addEventListener('click', () => {
+                const item = header.closest('.accordion-item');
+                const wasActive = item.classList.contains('active');
+                
+                document.querySelectorAll('.accordion-item.active').forEach(openItem => {
+                    openItem.classList.remove('active');
+                });
+                
+                if (!wasActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+        
+        // ===========================================
+        // 7. LÓGICA DEL MENÚ HAMBURGUESA (Móvil)
+        // ===========================================
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinksContainer = document.getElementById('main-nav');
+        if (menuToggle && navLinksContainer) {
+            menuToggle.addEventListener('click', () => {
+                const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+                navLinksContainer.classList.toggle('is-open');
+                menuToggle.setAttribute('aria-expanded', !isExpanded);
+                const icon = menuToggle.querySelector('i');
+                if (icon) {
+                    icon.classList.toggle('fa-bars');
+                    icon.classList.toggle('fa-times');
+                }
+            });
+
+            navLinksContainer.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (window.innerWidth <= 900 && navLinksContainer.classList.contains('is-open')) { 
+                        navLinksContainer.classList.remove('is-open');
+                        menuToggle.setAttribute('aria-expanded', 'false');
+                        const icon = menuToggle.querySelector('i');
+                        if (icon) {
+                            icon.classList.remove('fa-times');
+                            icon.classList.add('fa-bars');
+                        }
+                    }
+                });
+            });
+        }
+    });
+</script>
+</body>
+</html>
